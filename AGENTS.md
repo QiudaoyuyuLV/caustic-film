@@ -25,7 +25,7 @@
 - 渲染在用户的电脑 coop 上做（Windows 11 / PowerShell，`E:\ARI11_caustic`，隔离 Python 环境，不动用户别的软件和浏览器）。
 
 ## 当前状态
-见 README 的状态快照。配乐是醉鹅的 v3 锁定母带，画面时间码已冻结（`audio_spec/events_locked.csv`），**不要改点位表的帧号，除非用户确认**。用户还没用耳朵最终确认配乐平衡，在那之前不要重做配乐。
+见 README 的状态快照（12:40 更新：全片已拼好、QA 通过，整体约 8.3–8.5，还没到 9 分）。配乐是醉鹅的 v3 锁定母带，画面时间码已冻结（`audio_spec/events_locked.csv`），**不要改点位表的帧号，除非用户确认**。用户还没用耳朵最终确认配乐平衡，在那之前不要重做配乐。
 
 ## 大文件在哪
 帧、EXR、成片、配乐、旧版本全部不在这个仓库里：[`docs/07-where-things-live.md`](docs/07-where-things-live.md)。

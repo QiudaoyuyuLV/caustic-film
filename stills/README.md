@@ -16,6 +16,7 @@
 | `f0590_S7_cast_glass_colour.jpg` | S7 | 厚铸玻璃嵌在暗墙里，光只从玻璃穿过，带色光束 |
 | `f0600_S7_wall_caustic_pan.jpg` | S7 | 横摇到墙上的彩色焦散 |
 | `f0630_S8_push_back_to_the_line.jpg` | S8 | 颜色褪去，推向 Airy 条纹（注意：深推时墙面光子图分辨率不足，S8 在改进中） |
+| `f0628_S8_fine_photon_map_fold.jpg` | S8 | 细光子图版：深推到 3.5 cm 处仍清晰的焦散折线（交叉的亮带），粗图版这里只是一团青色渐变 |
 | `f0660_S9_two_bowls_meet.jpg` | S9 | 两只碗的心形同时最亮：相遇 |
 | `f0700_S10_a_drop_and_title.jpg` | S10 | 全片第一次直接拍到水：一滴水，片尾字「焦散」 |
 | `contact_sheet_every15_full_film.jpg` | 全片 | 每 15 帧一张的联系表（含 S4–S6 全尺寸重渲后的帧） |
