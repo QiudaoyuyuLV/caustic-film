@@ -1,0 +1,65 @@
+frame,event_type,intensity,end_frame,pitch,pan,notes
+0,chord,1,149,D,,
+0,ray,1,165,,-0.1,opening line (Airy fringes)
+60,caustic,0.6,240,,,heart caustic in the porcelain bowl; water texture under
+83,focus,0.45,,,0.3,caustic edge sharpens
+105,focus,0.55,,,-0.3,
+128,tap,0.5,,A5,0.2,
+141,jcut_drop,0.9,,,0.05,J-cut: drop sound leads picture (impact at 156)
+150,chord,1,179,Bm,,
+150,cut,0.6,,,,cut to the overhead bowl view (S3)
+156,drop,1,,,,drop lands in the bowl = groove starts (picture impact 156)
+156,groove,0.8,239,,,pattern=build;cresc=1
+158,focus,0.8,,,-0.4,first ring caustic sweeps the bowl
+168,focus,0.7,,,0.3,fold network swallows the heart
+180,chord,1,209,G,,
+180,focus,0.6,,,0.4,
+184,focus,0.55,,,-0.2,heart re-forms
+195,focus,0.65,,,-0.2,
+210,chord,1,239,A,,
+210,focus,0.75,,,0.2,push into cusp
+225,focus,0.85,,,0,
+239,whiteout,1,,,,cusp burns to white; cut on white at 240
+240,chord,1,299,D,,
+240,cut_big,1,,,,white / pool net
+240,groove,0.9,389,,,pattern=drive
+270,focus,0.6,,,0.4,net node flare
+300,chord,1,359,Bm,,
+300,cut,0.85,,,,hard cut 1
+330,focus,0.6,,,-0.4,
+360,chord,1,389,G,,
+360,cut,0.9,,,,hard cut 2
+375,focus,0.65,,,0.3,
+390,chord,1,404,A,,
+390,cut,0.95,,,,hard cut 3
+390,groove,0.85,419,,,pattern=drive16
+405,chord,1,434,Asus4,,
+405,cut_big,1,,,,hard cut 4
+420,freeze,1,434,,,time remap 1x->0; groove stops
+435,silence,1,479,,,absolute digital zero
+480,chord,1,539,D,,
+480,refract,0.8,539,,,n -> 1 grey
+540,chord,1,569,D,,
+540,colour,1,,,,colour born = D major triad
+540,groove,0.8,569,,,pattern=pulse
+555,focus,0.5,,,0.4,
+570,chord,1,599,G,,
+570,cut_big,1,,,,hard cut: stained-glass caustics (jewel shot 570-614)
+570,groove,1,614,,,pattern=big
+585,focus,0.6,,,0.3,a coloured pane flares on the wall
+600,chord,1,614,D,,
+600,focus,0.7,,,-0.3,
+612,ray,1,662,,-0.1,opening line returns
+615,chord,1,644,D,,
+615,groove,0.9,640,,,pattern=push16;cresc=1
+615,push,1,644,,,infinite push back to the Airy line (rhyme with frame 0)
+631,dissolve,0.8,644,,,wall fold dissolves into the Airy line (teal -> gold)
+645,chord,1,719,D,,
+645,groove,0.7,679,,,pattern=meet
+645,tap,0.55,,F#5,-0.3,two caustics appear
+660,meeting,1,,D5,,two caustics overlap -> unison
+672,focus,0.4,,,0.3,
+680,title_drop,1,,,,cut to the water drop reflecting the room; title fades in from 690
+690,title,1,719,,,焦散 CAUSTIC fades in
+694,fade,1,719,,,picture sinks to near-black under the title; sound tail continues
+720,end,1,,,,fade_frames=24
